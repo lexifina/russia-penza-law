@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:17:19Z",
+ "generated": "2026-12-01T06:33:01Z",
  "latest": {
   "pravo-penza|russia/penza/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2257,
     "source_in_scope": 2257
    },
-   "check_id": "ru-pravo-penza-20261130T054719Z",
+   "check_id": "ru-pravo-penza-20261201T055742Z",
    "commits": null,
    "corpus": "russia/penza/acts",
    "error": null,
-   "finished": "2026-11-30T05:48:14Z",
+   "finished": "2026-12-01T05:58:37Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region58: 2257 law-type documents listed (every page read); 2257 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2257 law-type documents in block region58; newest published 2026-11-20",
    "source": "pravo-penza",
-   "started": "2026-11-30T05:47:19Z",
+   "started": "2026-12-01T05:57:42Z",
    "unexplained": 0,
    "update": {
     "parts": []
