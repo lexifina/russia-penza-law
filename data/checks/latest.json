@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:09:45Z",
+ "generated": "2026-12-12T15:09:30Z",
  "latest": {
   "pravo-penza|russia/penza/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-penza-20261211T150527Z",
+   "check_id": "ru-pravo-penza-20261212T150514Z",
    "commits": null,
    "corpus": "russia/penza/acts",
    "error": "RuntimeError: russia-penza-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:28Z",
+   "finished": "2026-12-12T15:05:15Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-penza",
-   "started": "2026-12-11T15:05:27Z",
+   "started": "2026-12-12T15:05:14Z",
    "unexplained": 0,
    "verify": null
   }
