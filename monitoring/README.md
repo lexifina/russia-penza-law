@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Penza Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-17 15:05 UTC, Penza Oblast: Official Internet Portal of Legal Information (region58): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-18 23:39 UTC, Penza Oblast: Official Internet Portal of Legal Information (region58): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 23:39](checks/2026-12.md#ru-pravo-penza-20261218t233935z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 11:05](checks/2026-12.md#ru-pravo-penza-20261218t110555z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 09:05](checks/2026-12.md#ru-pravo-penza-20261218t090528z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 08:05](checks/2026-12.md#ru-pravo-penza-20261218t080527z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 05:11](checks/2026-12.md#ru-pravo-penza-20261218t051128z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 15:05](checks/2026-12.md#ru-pravo-penza-20261217t150548z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 14:07](checks/2026-12.md#ru-pravo-penza-20261217t140744z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 13:06](checks/2026-12.md#ru-pravo-penza-20261217t130600z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
