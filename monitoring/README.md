@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Penza Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Penza Oblast: Official Internet Portal of Legal Information (region58): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Penza Oblast: Official Internet Portal of Legal Information (region58): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-penza-20261226t211033z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-penza-20261223t080602z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-penza-20261223t051150z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-penza-20261222t150551z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-penza-20261222t140600z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-penza-20261222t130537z) | pravo-penza | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:48](checks/2026-11.md#ru-pravo-penza-20261129t054806z) | pravo-penza | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:54](checks/2026-11.md#ru-pravo-penza-20261128t055407z) | pravo-penza | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:45](checks/2026-11.md#ru-pravo-penza-20261127t054511z) | pravo-penza | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:49](checks/2026-11.md#ru-pravo-penza-20261126t054923z) | pravo-penza | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:24](checks/2026-11.md#ru-pravo-penza-20261125t062425z) | pravo-penza | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:24](checks/2026-11.md#ru-pravo-penza-20261124t142454z) | pravo-penza | 15 | 25 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-penza-law/compare/fd6a692b5187...04266c0e05c5) |
 
 ## Check it yourself
 
